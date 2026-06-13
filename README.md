@@ -26,10 +26,13 @@ The game uses Python's built-in Tkinter library for the graphical interface and 
 ## 📂 Project Structure
 
 ```text
-HangmanGame/
+CodeAlpha_HangmanGame/
 │
 ├── hangman.py
 ├── README.md
+└── screenshots/
+    ├── game_start.png
+    └── game_loss.png
 ```
 
 ## ▶️ How to Run
